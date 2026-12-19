@@ -1,0 +1,6 @@
+{
+  "name": "Cobalt",
+  "description": "Advanced multi-profile power browser with built-in proxy engine, userscript extensions, session cookie management, and live DevTools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

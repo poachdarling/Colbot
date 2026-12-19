@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Cobalt</string>
+    <string name="widget_label">Cobalt Quick Bar</string>
+    <string name="widget_description">Quick search, incognito tab, RAM trim, and live MCP server status</string>
+</resources>
